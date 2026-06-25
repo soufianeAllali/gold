@@ -4,6 +4,8 @@
   "private": false,
   "homepage": "https://soufi.github.io/gold/",
   "type": "module",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist",
   "scripts": {
     "dev": "vite",
     "start": "vite",
